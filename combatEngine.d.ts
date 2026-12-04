@@ -1,0 +1,14 @@
+import { CombatInput, CombatTickOutput, FighterSimState } from './types.js';
+export declare const GRAVITY = -26;
+export declare const JUMP_VELOCITY = 9.4;
+export declare const DODGE_DURATION_MS = 280;
+export declare const DODGE_IFRAME_MS = 220;
+export declare const DODGE_STAMINA_COST = 16;
+export declare const KNOCKDOWN_DURATION_MS = 950;
+export declare const WAKEUP_INVULN_MS = 450;
+export declare const COMBO_WINDOW_MS = 1600;
+export declare const FIGHTER_BODY_RADIUS = 0.52;
+export declare const EMPTY_INPUT: CombatInput;
+export declare function createFighterSimState(slot: 1 | 2, fighterId: string, roundsWon?: number): FighterSimState;
+export declare function resetFighterForRound(fighter: FighterSimState): void;
+export declare function stepCombatSimulation(p1: FighterSimState, p2: FighterSimState, p1Input: CombatInput, p2Input: CombatInput, arenaId: string, dtMs: number): CombatTickOutput;
